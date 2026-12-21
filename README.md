@@ -4,7 +4,7 @@
 
 I've been writing code for over 20 years — from enterprise Java to modern TypeScript stacks, from building SaaS platforms to helping startups launch as CTO. I design, build, and scale software that's robust, user-friendly, and aligned with real business goals.
 
-Currently freelancing and exploring the intersection of **AI adoption** and **developer tooling** with n8n and AI-SDK.
+Currently freelancing — including backend development for leasing applications — and exploring the intersection of **AI adoption** and **developer tooling** with n8n and AI-SDK.
 
 ---
 
@@ -55,7 +55,7 @@ Currently freelancing and exploring the intersection of **AI adoption** and **de
 ### 🚀 Notable Experience
 
 **Freelance Software Engineer** *(2021 – Present)*\
-Building Vue.js + TypeScript applications serving 10,000+ active users, GraphQL APIs with Node.js & MongoDB, and comprehensive E2E test suites.
+Building Vue.js + TypeScript applications serving 10,000+ active users, GraphQL APIs with Node.js & MongoDB, and comprehensive E2E test suites. Backend developer on leasing applications.
 
 **CEO/CTO @ Refacturing Ltd, London** *(2016 – 2024)*\
 Designed and shipped SaaS products for startups. Built Backend-as-a-Service platforms with Scala on AWS. Led teams and mentored developers.
