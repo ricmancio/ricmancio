@@ -4,7 +4,7 @@
 
 I've been writing code for over 20 years — from enterprise Java to modern TypeScript stacks, from building SaaS platforms to helping startups launch as CTO. I design, build, and scale software that's robust, user-friendly, and aligned with real business goals.
 
-Currently freelancing — including backend development for leasing applications — and exploring the intersection of **AI adoption** and **developer tooling** with n8n and AI-SDK.
+Currently freelancing — including Java backend development for leasing applications — and exploring the intersection of **AI adoption** and **developer tooling** with n8n and AI-SDK.
 
 ---
 
@@ -18,6 +18,9 @@ Currently freelancing — including backend development for leasing applications
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 
 **Backend**\
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![Quartz Scheduler](https://img.shields.io/badge/Quartz_Scheduler-1F4E79?style=flat&logo=clockify&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat&logo=graphql&logoColor=white)
@@ -55,7 +58,7 @@ Currently freelancing — including backend development for leasing applications
 ### 🚀 Notable Experience
 
 **Freelance Software Engineer** *(2021 – Present)*\
-Building Vue.js + TypeScript applications serving 10,000+ active users, GraphQL APIs with Node.js & MongoDB, and comprehensive E2E test suites. Backend developer on leasing applications.
+Building Vue.js + TypeScript applications serving 10,000+ active users, GraphQL APIs with Node.js & MongoDB, and comprehensive E2E test suites. Java backend developer on leasing applications with Spring Boot and Quartz Scheduler.
 
 **CEO/CTO @ Refacturing Ltd, London** *(2016 – 2024)*\
 Designed and shipped SaaS products for startups. Built Backend-as-a-Service platforms with Scala on AWS. Led teams and mentored developers.
